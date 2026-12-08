@@ -14,7 +14,7 @@ RUN setx /m PATH "C:\mongodb\bin;%PATH%"
 USER ContainerUser
 # doing this first to share cache across versions more aggressively
 
-COPY --from=mongo:8.3.17-windowsservercore-ltsc2022 \
+COPY --from=mongo:8.3.18-windowsservercore-ltsc2022 \
 	C:\\Windows\\System32\\msvcp140.dll \
 	C:\\Windows\\System32\\msvcp140_1.dll \
 	C:\\Windows\\System32\\vcruntime140.dll \
@@ -22,10 +22,10 @@ COPY --from=mongo:8.3.17-windowsservercore-ltsc2022 \
 	C:\\Windows\\System32\\
 
 # https://docs.mongodb.org/master/release-notes/8.3/
-ENV MONGO_VERSION 8.3.17
-# 11/05/2026, https://github.com/mongodb/mongo/tree/0e98d1f48d12e4364176246ea81ff9583c48739b
+ENV MONGO_VERSION 8.3.18
+# 11/24/2026, https://github.com/mongodb/mongo/tree/a54b13a295381f761425b429e801ea24a4a0df66
 
-COPY --from=mongo:8.3.17-windowsservercore-ltsc2022 C:\\mongodb C:\\mongodb
+COPY --from=mongo:8.3.18-windowsservercore-ltsc2022 C:\\mongodb C:\\mongodb
 RUN mongod --version
 
 VOLUME C:\\data\\db C:\\data\\configdb

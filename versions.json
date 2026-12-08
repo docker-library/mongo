@@ -137,10 +137,10 @@
   "8.2": null,
   "8.2-rc": null,
   "8.3": {
-    "changes": "https://jira.mongodb.org/issues/?jql=project%20%3D%20SERVER%20AND%20fixVersion%20%3D%20%228.3.17%22%20ORDER%20BY%20status%20DESC%2C%20priority%20DESC",
-    "date": "11/05/2026",
+    "changes": "https://jira.mongodb.org/issues/?jql=project%20%3D%20SERVER%20AND%20fixVersion%20%3D%20%228.3.18%22%20ORDER%20BY%20status%20DESC%2C%20priority%20DESC",
+    "date": "11/24/2026",
     "eol": null,
-    "githash": "0e98d1f48d12e4364176246ea81ff9583c48739b",
+    "githash": "a54b13a295381f761425b429e801ea24a4a0df66",
     "linux": "ubuntu2404",
     "notes": "https://docs.mongodb.org/master/release-notes/8.3/",
     "pgp": [
@@ -192,8 +192,8 @@
           "Router",
           "ServerNoService"
         ],
-        "msi": "https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-8.3.17-signed.msi",
-        "sha256": "de68c65242b36d408c82095825786367481e4f4b6550ea308d6bf86c9690d5b9",
+        "msi": "https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-8.3.18-signed.msi",
+        "sha256": "ebaad3296c707d58e7cfc9a17ca9bb730827a8fbf5158b4118e9998f97e17300",
         "variants": [
           "windowsservercore-ltsc2025",
           "windowsservercore-ltsc2022",
@@ -201,7 +201,7 @@
         ]
       }
     },
-    "version": "8.3.17"
+    "version": "8.3.18"
   },
   "8.3-rc": null,
   "9.0": {
