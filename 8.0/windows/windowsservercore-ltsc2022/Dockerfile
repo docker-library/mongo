@@ -9,11 +9,11 @@ FROM mcr.microsoft.com/windows/servercore:ltsc2022
 SHELL ["powershell", "-Command", "$ErrorActionPreference = 'Stop';"]
 
 # https://docs.mongodb.org/master/release-notes/8.0/
-ENV MONGO_VERSION 8.0.38
-# 11/05/2026, https://github.com/mongodb/mongo/tree/b2f7afe3a6838999fd375c7a7ea678189f795568
+ENV MONGO_VERSION 8.0.40
+# 11/24/2026, https://github.com/mongodb/mongo/tree/64a02417d09c0fed482bc8ac72ac57125884961e
 
-ENV MONGO_DOWNLOAD_URL https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-8.0.38-signed.msi
-ENV MONGO_DOWNLOAD_SHA256=5354609f78cdb06a9dd7fef49cb65a49d17d30cd24def73a1b64f8d5dad427eb
+ENV MONGO_DOWNLOAD_URL https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-8.0.40-signed.msi
+ENV MONGO_DOWNLOAD_SHA256=0c6ce2da319506974b2615b44cbfed745ee317b4041a41c69d82beabab393c29
 
 RUN Write-Host ('Downloading {0} ...' -f $env:MONGO_DOWNLOAD_URL); \
 	[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; \
